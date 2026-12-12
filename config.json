@@ -2,7 +2,7 @@
   "bookId": "zhena-puteshestvennika-vo-vremeni",
   "bookTitle": "Жена путешественника во времени",
   "bookAuthor": "Одри Ниффенеггер",
-  "totalDurationSec": 6333.53,
+  "totalDurationSec": 6333.17,
   "defaultQuestionDurationSec": 12,
   "chapters": [
     {
@@ -10,8 +10,8 @@
       "number": 0,
       "title": "Вступление. Об авторе и книге",
       "shortTitle": "Об авторе и книге",
-      "duration": 308.5,
-      "audio": "media/chapters/ch00.mp3",
+      "duration": 308.48,
+      "audio": "media/chapters/ch00.flac",
       "slides": [
         {
           "time": 0.0,
@@ -212,8 +212,8 @@
       "number": 1,
       "title": "Раздел 1. Пролог и библиотека Ньюберри: встреча двух времён",
       "shortTitle": "Пролог и библиотека Ньюберри: встреча двух времён",
-      "duration": 366.77,
-      "audio": "media/chapters/ch01.mp3",
+      "duration": 366.75,
+      "audio": "media/chapters/ch01.flac",
       "slides": [
         {
           "time": 0.0,
@@ -467,8 +467,8 @@
       "number": 2,
       "title": "Раздел 2. Поляна в Мичигане: шестилетняя Клэр и голубой дневник",
       "shortTitle": "Поляна в Мичигане: шестилетняя Клэр и голубой дневник",
-      "duration": 334.09,
-      "audio": "media/chapters/ch02.mp3",
+      "duration": 334.07,
+      "audio": "media/chapters/ch02.flac",
       "slides": [
         {
           "time": 0.0,
@@ -707,8 +707,8 @@
       "number": 3,
       "title": "Раздел 3. Филдовский музей, авария матери и уроки выживания",
       "shortTitle": "Филдовский музей, авария матери и уроки выживания",
-      "duration": 356.44,
-      "audio": "media/chapters/ch03.mp3",
+      "duration": 356.42,
+      "audio": "media/chapters/ch03.flac",
       "slides": [
         {
           "time": 0.0,
@@ -941,8 +941,8 @@
       "number": 4,
       "title": "Раздел 4. Ингрид, панк-рок и бег вдоль ледяного озера",
       "shortTitle": "Ингрид, панк-рок и бег вдоль ледяного озера",
-      "duration": 360.42,
-      "audio": "media/chapters/ch04.mp3",
+      "duration": 360.4,
+      "audio": "media/chapters/ch04.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1186,8 +1186,8 @@
       "number": 5,
       "title": "Раздел 5. Рождество в Медоуларке и «Лолита» в гостиной",
       "shortTitle": "Рождество в Медоуларке и «Лолита» в гостиной",
-      "duration": 349.49,
-      "audio": "media/chapters/ch05.mp3",
+      "duration": 349.47,
+      "audio": "media/chapters/ch05.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1420,8 +1420,8 @@
       "number": 6,
       "title": "Раздел 6. Отец-скрипач, дом на реке и знакомство двух миров",
       "shortTitle": "Отец-скрипач, дом на реке и знакомство двух миров",
-      "duration": 328.64,
-      "audio": "media/chapters/ch06.mp3",
+      "duration": 328.62,
+      "audio": "media/chapters/ch06.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1644,8 +1644,8 @@
       "number": 7,
       "title": "Раздел 7. Таблетка от дара и самосуд: риспедал и Джейсон",
       "shortTitle": "Таблетка от дара и самосуд: риспедал и Джейсон",
-      "duration": 328.51,
-      "audio": "media/chapters/ch07.mp3",
+      "duration": 328.49,
+      "audio": "media/chapters/ch07.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1879,8 +1879,8 @@
       "number": 8,
       "title": "Раздел 8. Свадьба в церкви: когда «другое Я» выходит к алтарю",
       "shortTitle": "Свадьба в церкви: когда «другое Я» выходит к алтарю",
-      "duration": 337.98,
-      "audio": "media/chapters/ch08.mp3",
+      "duration": 337.96,
+      "audio": "media/chapters/ch08.flac",
       "slides": [
         {
           "time": 0.0,
@@ -2108,8 +2108,8 @@
       "number": 9,
       "title": "Раздел 9. Дом на Линкольн-сквер, лотерея и мастерская бумаги",
       "shortTitle": "Дом на Линкольн-сквер, лотерея и мастерская бумаги",
-      "duration": 365.16,
-      "audio": "media/chapters/ch09.mp3",
+      "duration": 365.14,
+      "audio": "media/chapters/ch09.flac",
       "slides": [
         {
           "time": 0.0,
@@ -2363,8 +2363,8 @@
       "number": 10,
       "title": "Раздел 10. Доктор Кендрик, мыши в клетке и спор об эволюции",
       "shortTitle": "Доктор Кендрик, мыши в клетке и спор об эволюции",
-      "duration": 372.21,
-      "audio": "media/chapters/ch10.mp3",
+      "duration": 372.19,
+      "audio": "media/chapters/ch10.flac",
       "slides": [
         {
           "time": 0.0,
@@ -2623,8 +2623,8 @@
       "number": 11,
       "title": "Раздел 11. Шесть выкидышей, «стерилизация» и седьмая надежда",
       "shortTitle": "Шесть выкидышей, «стерилизация» и седьмая надежда",
-      "duration": 361.61,
-      "audio": "media/chapters/ch11.mp3",
+      "duration": 361.59,
+      "audio": "media/chapters/ch11.flac",
       "slides": [
         {
           "time": 0.0,
@@ -2878,8 +2878,8 @@
       "number": 12,
       "title": "Раздел 12. Встреча с десятилетней Альбой и рождение нового поколения",
       "shortTitle": "Встреча с десятилетней Альбой и рождение нового поколения",
-      "duration": 340.25,
-      "audio": "media/chapters/ch12.mp3",
+      "duration": 340.23,
+      "audio": "media/chapters/ch12.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3102,8 +3102,8 @@
       "number": 13,
       "title": "Раздел 13. Секрет Клэр, выставка птиц и стальная клетка в Ньюберри",
       "shortTitle": "Секрет Клэр, выставка птиц и стальная клетка в Ньюберри",
-      "duration": 353.23,
-      "audio": "media/chapters/ch13.mp3",
+      "duration": 353.21,
+      "audio": "media/chapters/ch13.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3336,8 +3336,8 @@
       "number": 14,
       "title": "Раздел 14. Приговор Кендрика, людены и «блочная Вселенная»",
       "shortTitle": "Приговор Кендрика, людены и «блочная Вселенная»",
-      "duration": 390.69,
-      "audio": "media/chapters/ch14.mp3",
+      "duration": 390.67,
+      "audio": "media/chapters/ch14.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3601,8 +3601,8 @@
       "number": 15,
       "title": "Раздел 15. Парковка на Монро-стрит, ампутация и последняя новогодняя ночь",
       "shortTitle": "Парковка на Монро-стрит, ампутация и последняя новогодняя ночь",
-      "duration": 367.34,
-      "audio": "media/chapters/ch15.mp3",
+      "duration": 367.32,
+      "audio": "media/chapters/ch15.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3850,8 +3850,8 @@
       "number": 16,
       "title": "Раздел 16. Трактат о тоске: Пенелопа и ловушка прощального письма",
       "shortTitle": "Трактат о тоске: Пенелопа и ловушка прощального письма",
-      "duration": 356.44,
-      "audio": "media/chapters/ch16.mp3",
+      "duration": 356.42,
+      "audio": "media/chapters/ch16.flac",
       "slides": [
         {
           "time": 0.0,
@@ -4105,8 +4105,8 @@
       "number": 17,
       "title": "Раздел 17. «Возрождение», «Всегда снова» и урок внутренней нормы",
       "shortTitle": "«Возрождение», «Всегда снова» и урок внутренней нормы",
-      "duration": 355.76,
-      "audio": "media/chapters/ch17.mp3",
+      "duration": 355.74,
+      "audio": "media/chapters/ch17.flac",
       "slides": [
         {
           "time": 0.0,
